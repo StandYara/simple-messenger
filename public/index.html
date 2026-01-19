@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в мессенджер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-form">
+            <h1>Simple Messenger</h1>
+            <p class="subtitle">Войдите в аккаунт для общения</p>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" required placeholder="user1@mail.com" value="user1@mail.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" required placeholder="123456" value="123456">
+                </div>
+
+                <button type="submit" class="btn">Войти</button>
+
+                <div class="users-info">
+                    <h3>Тестовые пользователи:</h3>
+                    <p>• user1@mail.com / 123456</p>
+                    <p>• user2@mail.com / 123456</p>
+                </div>
+            </form>
+
+            <div id="errorMessage" class="error-message"></div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
